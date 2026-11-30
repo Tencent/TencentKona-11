@@ -111,7 +111,7 @@ class LinuxCDebugger implements CDebugger {
        Address pc  = context.getRegisterAsAddress(LOONGARCH64ThreadContext.PC);
        if (pc == null) return null;
        return new LinuxLOONGARCH64CFrame(dbg, fp, pc);
-    } else if (cpu.equals("ppc64")) {
+    }  else if (cpu.equals("ppc64")) {
         PPC64ThreadContext context = (PPC64ThreadContext) thread.getContext();
         Address sp = context.getRegisterAsAddress(PPC64ThreadContext.SP);
         if (sp == null) return null;
